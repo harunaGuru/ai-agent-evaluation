@@ -1,6 +1,7 @@
-# ai-eval
+#ai-agent-evaluation
 
-`ai-eval` is a Python project for building and evaluating a conversational refund-support agent. The agent uses LangChain and LangGraph tools to validate a customer username, retrieve purchase history, calculate 30-day refund eligibility, and create a simulated refund ticket. DeepEval evaluates the agent's tool calls, tool arguments, answer correctness, task completion, planning, plan adherence, and step efficiency.
+
+`ai-agent-evaluation` is a Python project for building and evaluating a conversational refund-support agent. The agent uses LangChain and LangGraph tools to validate a customer username, retrieve purchase history, calculate 30-day refund eligibility, and create a simulated refund ticket. DeepEval evaluates the agent's tool calls, tool arguments, answer correctness, task completion, planning, plan adherence, and step efficiency.
 
 The project is a local demonstration:
 
