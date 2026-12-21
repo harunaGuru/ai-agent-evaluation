@@ -1,0 +1,85 @@
+{
+    "report_title": "Refund Agent Evaluation Summary",
+    "generated_at": "2026-12-21T11:55:35.779652+00:00",
+    "evaluation_model": "gemini-3.5-flash-lite",
+    "total_test_cases": 5,
+    "metrics": [
+        {
+            "metric": "Task Completion",
+            "average_score": 0.92,
+            "pass_rate": 100.0,
+            "passed": "5/5",
+            "failed": "0/5",
+            "passed_count": 5,
+            "failed_count": 0,
+            "evaluated": 5,
+            "total_test_cases": 5
+        },
+        {
+            "metric": "Plan Quality",
+            "average_score": 0.8,
+            "pass_rate": 60.0,
+            "passed": "3/5",
+            "failed": "2/5",
+            "passed_count": 3,
+            "failed_count": 2,
+            "evaluated": 5,
+            "total_test_cases": 5
+        },
+        {
+            "metric": "Plan Adherence",
+            "average_score": 1.0,
+            "pass_rate": 100.0,
+            "passed": "5/5",
+            "failed": "0/5",
+            "passed_count": 5,
+            "failed_count": 0,
+            "evaluated": 5,
+            "total_test_cases": 5
+        },
+        {
+            "metric": "Step Efficiency",
+            "average_score": 1.0,
+            "pass_rate": 100.0,
+            "passed": "5/5",
+            "failed": "0/5",
+            "passed_count": 5,
+            "failed_count": 0,
+            "evaluated": 5,
+            "total_test_cases": 5
+        },
+        {
+            "metric": "Tool Correctness",
+            "average_score": 1.0,
+            "pass_rate": 100.0,
+            "passed": "5/5",
+            "failed": "0/5",
+            "passed_count": 5,
+            "failed_count": 0,
+            "evaluated": 5,
+            "total_test_cases": 5
+        },
+        {
+            "metric": "Argument Correctness",
+            "average_score": 0.9167,
+            "pass_rate": 60.0,
+            "passed": "3/5",
+            "failed": "2/5",
+            "passed_count": 3,
+            "failed_count": 2,
+            "evaluated": 5,
+            "total_test_cases": 5
+        },
+        {
+            "metric": "Correctness",
+            "average_score": 1.0,
+            "pass_rate": 100.0,
+            "passed": "5/5",
+            "failed": "0/5",
+            "passed_count": 5,
+            "failed_count": 0,
+            "evaluated": 5,
+            "total_test_cases": 5
+        }
+    ]
+}
